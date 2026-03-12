@@ -1,0 +1,56 @@
+{
+  "InputFields": [
+    {
+      "Id": 19,
+      "Name": "Nume",
+      "DefaultValue": "",
+      "Type": "Input",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 14,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 0
+    },
+    {
+      "Id": 20,
+      "Name": "Serie",
+      "DefaultValue": "",
+      "Type": "Input",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 14,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 1
+    }
+  ],
+  "OutputFields": [],
+  "Id": 14,
+  "GlobalId": "644d8afb-dd79-47f1-91ed-35cb68452a2a",
+  "ContractId": null,
+  "ConfigGenerationGlobalId": "644d8afb-dd79-47f1-91ed-35cb68452a2a",
+  "EnvironmentId": 1,
+  "Name": "Creare Serie Client",
+  "Description": "",
+  "IsDebug": false,
+  "IsSystem": false,
+  "ActionList": {
+    "Id": 1688,
+    "GlobalId": "7dad0ef5-25b1-43a9-b47d-f747b8d45e78",
+    "Actions": [],
+    "IsInvalid": false
+  },
+  "ActionStackId": 0,
+  "CreatedBy": 2,
+  "CreatedOn": "2026-03-10T11:37:29.894098+00:00",
+  "LastModifiedBy": 2,
+  "LastModifiedOn": "2026-03-10T11:37:29.894098+00:00",
+  "DiagramXML": null,
+  "IsCorrupted": false,
+  "NamespaceUid": "8098259e-211f-491a-b2c3-4f12861210ad"
+}

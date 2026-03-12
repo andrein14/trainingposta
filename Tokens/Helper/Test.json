@@ -1,0 +1,22 @@
+{
+  "globalId": "6c0e6c40-c1cc-4c51-b29c-8b7c6ff0a46c",
+  "namespace": {
+    "globalId": "52d04e8c-8a49-4e53-a2dc-8e37d59b9807",
+    "name": "Helper",
+    "isSystem": false
+  },
+  "name": "Test",
+  "description": "",
+  "defaultValue": "",
+  "cacheTimeSec": 0,
+  "cacheLayer": "global",
+  "replaceTokens": false,
+  "decodeHtml": false,
+  "stripHtmlTags": false,
+  "src": {
+    "type": "string",
+    "text": "TEST POSTA",
+    "evaluateTokens": false,
+    "params": []
+  }
+}

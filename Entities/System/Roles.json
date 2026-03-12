@@ -1,0 +1,11 @@
+{
+  "Id": 2,
+  "GlobalId": "b41508fe-0646-4f67-b3d6-fe16b3a6497b",
+  "BuiltInEntityType": "Roles",
+  "Properties": [
+    {
+      "Name": "RoleName",
+      "GlobalId": "eae2bf56-2f14-4046-a707-ebbeeeb72678"
+    }
+  ]
+}

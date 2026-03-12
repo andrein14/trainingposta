@@ -1,0 +1,843 @@
+{
+  "Settings": {
+    "LogoPath": "Static/SiteLogo.png",
+    "AppDefinitionPath": "Static/app.json"
+  },
+  "Pages": [
+    {
+      "GlobalId": "8a761c5e-482f-4e74-8bc2-416447aa05b4",
+      "TabPath": "//Home",
+      "ContentPath": "Pages/Home/tab.xml"
+    },
+    {
+      "GlobalId": "f350cb67-3b89-4e62-a281-cec1aa094567",
+      "TabPath": "//SearchResults",
+      "ContentPath": "Pages/SearchResults/tab.xml"
+    },
+    {
+      "GlobalId": "fe5aa19e-a9fc-49e6-b2b4-f2984d9e0eab",
+      "TabPath": "//404ErrorPage",
+      "ContentPath": "Pages/404ErrorPage/tab.xml"
+    },
+    {
+      "GlobalId": "9c89916b-67e2-4da8-999b-afb313373aa3",
+      "TabPath": "//UserProfile",
+      "ContentPath": "Pages/UserProfile/tab.xml"
+    },
+    {
+      "GlobalId": "cd21b5df-af7e-421d-a84a-66f255e16bdb",
+      "TabPath": "//paa-login",
+      "ContentPath": "Pages/paa-login/tab.xml"
+    },
+    {
+      "GlobalId": "bf63f67b-467a-4a36-858e-f9f0ec59b0b3",
+      "TabPath": "//reset-password",
+      "ContentPath": "Pages/reset-password/tab.xml"
+    },
+    {
+      "GlobalId": "dfb3cae4-59f8-4800-840c-97d3ea227a9b",
+      "TabPath": "//forgot-password",
+      "ContentPath": "Pages/forgot-password/tab.xml"
+    },
+    {
+      "GlobalId": "77ba45eb-c22f-4a37-ade0-98edc80ec56a",
+      "TabPath": "//registration",
+      "ContentPath": "Pages/registration/tab.xml"
+    },
+    {
+      "GlobalId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ParentPageGlobalId": "121763b3-6be3-4a3f-9a5a-be309a5e28a9",
+      "TabPath": "//Comenzi//Detail",
+      "ContentPath": "Pages/Comenzi/Detail/tab.xml"
+    },
+    {
+      "GlobalId": "5c844a32-24ec-4bcb-a8d4-248e18fddd03",
+      "ParentPageGlobalId": "252cb589-dd35-4dbc-95f1-11fe7276d4d1",
+      "TabPath": "//Comenzi//Produse//Detail",
+      "ContentPath": "Pages/Comenzi/Produse/Detail/tab.xml"
+    },
+    {
+      "GlobalId": "252cb589-dd35-4dbc-95f1-11fe7276d4d1",
+      "ParentPageGlobalId": "121763b3-6be3-4a3f-9a5a-be309a5e28a9",
+      "TabPath": "//Comenzi//Produse",
+      "ContentPath": "Pages/Comenzi/Produse/tab.xml"
+    },
+    {
+      "GlobalId": "121763b3-6be3-4a3f-9a5a-be309a5e28a9",
+      "TabPath": "//Comenzi",
+      "ContentPath": "Pages/Comenzi/tab.xml"
+    },
+    {
+      "GlobalId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ParentPageGlobalId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "TabPath": "//Clienti//Detail",
+      "ContentPath": "Pages/Clienti/Detail/tab.xml"
+    },
+    {
+      "GlobalId": "507ab173-6235-40fc-8d0e-e78bd35f98de",
+      "ParentPageGlobalId": "6267fe82-6b6a-4f79-b326-a1bc47a31cd2",
+      "TabPath": "//Clienti//TipuriClienti//Detail",
+      "ContentPath": "Pages/Clienti/TipuriClienti/Detail/tab.xml"
+    },
+    {
+      "GlobalId": "6267fe82-6b6a-4f79-b326-a1bc47a31cd2",
+      "ParentPageGlobalId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "TabPath": "//Clienti//TipuriClienti",
+      "ContentPath": "Pages/Clienti/TipuriClienti/tab.xml"
+    },
+    {
+      "GlobalId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "TabPath": "//Clienti",
+      "ContentPath": "Pages/Clienti/tab.xml"
+    },
+    {
+      "GlobalId": "d80a0959-386c-4743-bdc4-6b83cea69039",
+      "TabPath": "//Paginamea",
+      "ContentPath": "Pages/Paginamea/tab.xml"
+    }
+  ],
+  "Modules": [
+    {
+      "GlobalId": "71044cb1-e46b-43f8-8841-803b66697f5d",
+      "ParentPageId": "8a761c5e-482f-4e74-8bc2-416447aa05b4",
+      "ModuleTitle": "Getting Started with Plant an App",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Home/Getting Started with Plant an App.xml"
+    },
+    {
+      "GlobalId": "8758ccc3-7451-4bfd-96dd-6361d44be46f",
+      "ParentPageId": "f350cb67-3b89-4e62-a281-cec1aa094567",
+      "ModuleTitle": "Header",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/SearchResults/Header.xml"
+    },
+    {
+      "GlobalId": "7f5828bb-18dc-4b7b-98be-977763df570a",
+      "ParentPageId": "f350cb67-3b89-4e62-a281-cec1aa094567",
+      "ModuleTitle": "avt.SearchBoost.Results",
+      "FriendlyName": "avt.SearchBoost.Results",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/SearchResults/Untitled avt.SearchBoost.Results 3 in ContentPane.xml"
+    },
+    {
+      "GlobalId": "728d4f29-eda8-40fa-badd-7fdbcfd9de18",
+      "ParentPageId": "fe5aa19e-a9fc-49e6-b2b4-f2984d9e0eab",
+      "ModuleTitle": "Page cannot be found",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/404ErrorPage/Page cannot be found.xml"
+    },
+    {
+      "GlobalId": "fb1b419e-9469-43d2-969f-e87bbec3ba76",
+      "ParentPageId": "9c89916b-67e2-4da8-999b-afb313373aa3",
+      "ModuleTitle": "My Profile",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/UserProfile/My Profile.xml"
+    },
+    {
+      "GlobalId": "ee97c87b-1356-4b48-8e84-6bcb012a6378",
+      "ParentPageId": "cd21b5df-af7e-421d-a84a-66f255e16bdb",
+      "ModuleTitle": "Login Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPaneCenter",
+      "Order": 1,
+      "ContentPath": "Pages/paa-login/Login Form.xml"
+    },
+    {
+      "GlobalId": "af326a27-4e15-40a2-9195-c6f4fb1717bb",
+      "ParentPageId": "cd21b5df-af7e-421d-a84a-66f255e16bdb",
+      "ModuleTitle": "Account Login",
+      "FriendlyName": "Account Login",
+      "PaneName": "DnnHiddenLogin",
+      "Order": 1,
+      "ContentPath": "Pages/paa-login/Untitled Account Login 1 in DnnHiddenLogin.xml"
+    },
+    {
+      "GlobalId": "eab4164e-aac6-4be5-b8fd-852e812c3f1b",
+      "ParentPageId": "bf63f67b-467a-4a36-858e-f9f0ec59b0b3",
+      "ModuleTitle": "Reset Password",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPaneCenter",
+      "Order": 1,
+      "ContentPath": "Pages/reset-password/Reset Password.xml"
+    },
+    {
+      "GlobalId": "8742d86b-895d-4aa2-9a92-258643f848c8",
+      "ParentPageId": "dfb3cae4-59f8-4800-840c-97d3ea227a9b",
+      "ModuleTitle": "Forgot Password",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPaneCenter",
+      "Order": 1,
+      "ContentPath": "Pages/forgot-password/Forgot Password.xml"
+    },
+    {
+      "GlobalId": "4b4ba3a8-439a-428f-bbf2-b8821adb483d",
+      "ParentPageId": "77ba45eb-c22f-4a37-ade0-98edc80ec56a",
+      "ModuleTitle": "Register Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/registration/Register Form.xml"
+    },
+    {
+      "GlobalId": "d477dc1b-a6e6-4c71-9826-e5bce2a950c4",
+      "ParentPageId": "121763b3-6be3-4a3f-9a5a-be309a5e28a9",
+      "ModuleTitle": "Header",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Comenzi/Header.xml"
+    },
+    {
+      "GlobalId": "94a1c1e6-0d8a-4bcc-8c98-39f89a8666a4",
+      "ParentPageId": "121763b3-6be3-4a3f-9a5a-be309a5e28a9",
+      "ModuleTitle": "Comenzi Listing",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Comenzi/Comenzi Listing.xml"
+    },
+    {
+      "GlobalId": "0db6fe40-0611-4646-a986-9dea85a01572",
+      "ParentPageId": "121763b3-6be3-4a3f-9a5a-be309a5e28a9",
+      "ModuleTitle": "Comanda Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Comenzi/Comanda Form.xml"
+    },
+    {
+      "GlobalId": "146bf4cf-4127-4a4d-bc46-6be6d848aa5e",
+      "ParentPageId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "ModuleTitle": "Header",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Clienti/Header.xml"
+    },
+    {
+      "GlobalId": "786607e5-78bf-4f53-9c09-15b2bf20d364",
+      "ParentPageId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "ModuleTitle": "Dashboard",
+      "FriendlyName": "PlantAnApp Dashboard",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Clienti/Dashboard.xml"
+    },
+    {
+      "GlobalId": "a14883bc-6f46-442f-a064-efc3d76f75c8",
+      "ParentPageId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "ModuleTitle": "Clienti Listing",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Clienti/Clienti Listing.xml"
+    },
+    {
+      "GlobalId": "57a272b6-4f7c-460e-9400-80f4e69b331c",
+      "ParentPageId": "1d50fa0a-08e3-4a02-b173-9d0e94b93db3",
+      "ModuleTitle": "Client Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 7,
+      "ContentPath": "Pages/Clienti/Client Form.xml"
+    },
+    {
+      "GlobalId": "50f131e2-7978-4b38-98fe-5ce6e0ca88f1",
+      "ParentPageId": "d80a0959-386c-4743-bdc4-6b83cea69039",
+      "ModuleTitle": "Enter Title",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Paginamea/Enter Title.xml"
+    },
+    {
+      "GlobalId": "4e7c8518-21ee-48c8-9626-1c09f706ddc4",
+      "ParentPageId": "d80a0959-386c-4743-bdc4-6b83cea69039",
+      "ModuleTitle": "avt.ActionGrid",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Paginamea/Untitled avt.ActionGrid 3 in ContentPane.xml"
+    },
+    {
+      "GlobalId": "f6af4b8d-49e3-4a0a-8f05-8736740e7332",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Header Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Comenzi/Detail/Header Form.xml"
+    },
+    {
+      "GlobalId": "95e5af5f-43c7-4def-95c7-62c79c43c387",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Details Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Comenzi/Detail/Details Form.xml"
+    },
+    {
+      "GlobalId": "f1fbdc02-d3b6-437d-a119-44539eba999d",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Comanda Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Comenzi/Detail/Comanda Form.xml"
+    },
+    {
+      "GlobalId": "2fc3f370-129e-466a-b94c-38cd39681f6a",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Tabs",
+      "FriendlyName": "avt.TabsPro",
+      "PaneName": "ContentPane",
+      "Order": 7,
+      "ContentPath": "Pages/Comenzi/Detail/Tabs.xml"
+    },
+    {
+      "GlobalId": "96b9cf0c-c0d2-44e1-a805-e506a36898b9",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Lista Produse List",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 9,
+      "ContentPath": "Pages/Comenzi/Detail/Lista Produse List.xml"
+    },
+    {
+      "GlobalId": "d94d0ecc-a119-4641-bb81-15a082a1f755",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Link Existing Lista Produse Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 11,
+      "ContentPath": "Pages/Comenzi/Detail/Link Existing Lista Produse Form.xml"
+    },
+    {
+      "GlobalId": "ff59ce8f-7b6d-4233-a4dc-3a4718e7614c",
+      "ParentPageId": "c4be7f22-4126-43d8-bb2b-b14696e8f577",
+      "ModuleTitle": "Lista Produse Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 13,
+      "ContentPath": "Pages/Comenzi/Detail/Lista Produse Form.xml"
+    },
+    {
+      "GlobalId": "49d3f916-8b96-41f8-98a5-1ec9f6da8d00",
+      "ParentPageId": "252cb589-dd35-4dbc-95f1-11fe7276d4d1",
+      "ModuleTitle": "Header",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Comenzi/Produse/Header.xml"
+    },
+    {
+      "GlobalId": "e304920c-1478-462a-b875-ced239f6acc1",
+      "ParentPageId": "252cb589-dd35-4dbc-95f1-11fe7276d4d1",
+      "ModuleTitle": "Produse Listing",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Comenzi/Produse/Produse Listing.xml"
+    },
+    {
+      "GlobalId": "1da91751-54bc-4399-bbd4-9666de5a9701",
+      "ParentPageId": "252cb589-dd35-4dbc-95f1-11fe7276d4d1",
+      "ModuleTitle": "Produs Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Comenzi/Produse/Produs Form.xml"
+    },
+    {
+      "GlobalId": "1298d1bd-6683-4c8c-859a-627d39195a2c",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Header Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Clienti/Detail/Header Form.xml"
+    },
+    {
+      "GlobalId": "f7a59aff-49eb-45be-8bca-1ac526b08be7",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Details Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Clienti/Detail/Details Form.xml"
+    },
+    {
+      "GlobalId": "82d1bdb8-1697-41e9-ad6f-04ff7e4d5165",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Client Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Clienti/Detail/Client Form.xml"
+    },
+    {
+      "GlobalId": "10560d8d-9f4a-46b9-aa1e-a1fafba872ba",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Tabs",
+      "FriendlyName": "avt.TabsPro",
+      "PaneName": "ContentPane",
+      "Order": 7,
+      "ContentPath": "Pages/Clienti/Detail/Tabs.xml"
+    },
+    {
+      "GlobalId": "5a1ab6eb-63bb-42fb-8f5e-bb60f8302199",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Comenzi List",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 9,
+      "ContentPath": "Pages/Clienti/Detail/Comenzi List.xml"
+    },
+    {
+      "GlobalId": "3b07a8c4-c3ff-4cdf-9f50-7add0f4b1cfb",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Link Existing Comenzi Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 11,
+      "ContentPath": "Pages/Clienti/Detail/Link Existing Comenzi Form.xml"
+    },
+    {
+      "GlobalId": "96b9b615-bbf0-4f65-857d-19cfdc4d5e17",
+      "ParentPageId": "29dfee51-319a-44a8-be13-c4e37767a9ea",
+      "ModuleTitle": "Comenzi Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 13,
+      "ContentPath": "Pages/Clienti/Detail/Comenzi Form.xml"
+    },
+    {
+      "GlobalId": "18ca8974-76d0-4d9d-ac8b-536eb272cfea",
+      "ParentPageId": "6267fe82-6b6a-4f79-b326-a1bc47a31cd2",
+      "ModuleTitle": "Header",
+      "FriendlyName": "Text/HTML",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Header.xml"
+    },
+    {
+      "GlobalId": "831abdea-9d1e-4bb0-b750-8f5a104448d6",
+      "ParentPageId": "6267fe82-6b6a-4f79-b326-a1bc47a31cd2",
+      "ModuleTitle": "Tipuri Clienti Listing",
+      "FriendlyName": "avt.ActionGrid",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Tipuri Clienti Listing.xml"
+    },
+    {
+      "GlobalId": "55e03a1e-ea16-40c9-9afb-dc480eb69d8c",
+      "ParentPageId": "6267fe82-6b6a-4f79-b326-a1bc47a31cd2",
+      "ModuleTitle": "Tip Client Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Tip Client Form.xml"
+    },
+    {
+      "GlobalId": "d353d0c7-8a3f-4b87-92ce-379e1bb55eec",
+      "ParentPageId": "507ab173-6235-40fc-8d0e-e78bd35f98de",
+      "ModuleTitle": "Header Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Detail/Header Form.xml"
+    },
+    {
+      "GlobalId": "d4a162d1-d551-475e-8002-b0c42d9b3e5f",
+      "ParentPageId": "507ab173-6235-40fc-8d0e-e78bd35f98de",
+      "ModuleTitle": "Details Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Detail/Details Form.xml"
+    },
+    {
+      "GlobalId": "4c9da25a-6823-4296-a33e-4e223987f9db",
+      "ParentPageId": "507ab173-6235-40fc-8d0e-e78bd35f98de",
+      "ModuleTitle": "Tip Client Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Detail/Tip Client Form.xml"
+    },
+    {
+      "GlobalId": "90097d0b-5083-4985-b661-c133e90a2953",
+      "ParentPageId": "507ab173-6235-40fc-8d0e-e78bd35f98de",
+      "ModuleTitle": "Tabs",
+      "FriendlyName": "avt.TabsPro",
+      "PaneName": "ContentPane",
+      "Order": 7,
+      "ContentPath": "Pages/Clienti/TipuriClienti/Detail/Tabs.xml"
+    },
+    {
+      "GlobalId": "ff1982e1-b9f7-45dc-8096-667e40614268",
+      "ParentPageId": "5c844a32-24ec-4bcb-a8d4-248e18fddd03",
+      "ModuleTitle": "Header Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 1,
+      "ContentPath": "Pages/Comenzi/Produse/Detail/Header Form.xml"
+    },
+    {
+      "GlobalId": "1ff3ea8c-d364-426d-b2f7-863f002c4af9",
+      "ParentPageId": "5c844a32-24ec-4bcb-a8d4-248e18fddd03",
+      "ModuleTitle": "Details Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 3,
+      "ContentPath": "Pages/Comenzi/Produse/Detail/Details Form.xml"
+    },
+    {
+      "GlobalId": "4d5632f6-8399-4c6d-b1db-7549a44e3d49",
+      "ParentPageId": "5c844a32-24ec-4bcb-a8d4-248e18fddd03",
+      "ModuleTitle": "Produs Form",
+      "FriendlyName": "avt.Action Form",
+      "PaneName": "ContentPane",
+      "Order": 5,
+      "ContentPath": "Pages/Comenzi/Produse/Detail/Produs Form.xml"
+    },
+    {
+      "GlobalId": "edc07574-f557-4b5b-bd49-d83de52fc98a",
+      "ParentPageId": "5c844a32-24ec-4bcb-a8d4-248e18fddd03",
+      "ModuleTitle": "Tabs",
+      "FriendlyName": "avt.TabsPro",
+      "PaneName": "ContentPane",
+      "Order": 7,
+      "ContentPath": "Pages/Comenzi/Produse/Detail/Tabs.xml"
+    }
+  ],
+  "TokenNamespaces": [
+    {
+      "GlobalId": "239438d6-f1f6-4da5-962d-06a2b8492377",
+      "Name": "PAASysAutomation"
+    },
+    {
+      "GlobalId": "1e9f7bdf-21db-497f-a433-a53ef2e670fa",
+      "Name": "PAASysDocuments"
+    },
+    {
+      "GlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "Name": "PAASysUpdates"
+    },
+    {
+      "GlobalId": "0583676d-fe65-4454-946d-c9b5951b824e",
+      "Name": "PAASysUserGuide"
+    },
+    {
+      "GlobalId": "52d04e8c-8a49-4e53-a2dc-8e37d59b9807",
+      "Name": "Helper"
+    }
+  ],
+  "Tokens": [
+    {
+      "GlobalId": "f5dfe3d1-96a5-42a2-a58b-2c2975b28912",
+      "NamespaceGlobalId": "239438d6-f1f6-4da5-962d-06a2b8492377",
+      "DefinitionPath": "Tokens/PAASysAutomation/JobStatusLabel.json",
+      "SourcePath": "Tokens/PAASysAutomation/JobStatusLabel.cshtml"
+    },
+    {
+      "GlobalId": "3cc2b464-10f8-424f-905c-8a20bdd30685",
+      "NamespaceGlobalId": "1e9f7bdf-21db-497f-a433-a53ef2e670fa",
+      "DefinitionPath": "Tokens/PAASysDocuments/ConvertBtoMB.json",
+      "SourcePath": "Tokens/PAASysDocuments/ConvertBtoMB.cshtml"
+    },
+    {
+      "GlobalId": "7262c6af-4c52-4f2f-9ffb-5f735b032226",
+      "NamespaceGlobalId": "1e9f7bdf-21db-497f-a433-a53ef2e670fa",
+      "DefinitionPath": "Tokens/PAASysDocuments/FolderFileListingLink.json",
+      "SourcePath": "Tokens/PAASysDocuments/FolderFileListingLink.cshtml"
+    },
+    {
+      "GlobalId": "56d1163e-30de-45d3-a376-c9fcf2e632f9",
+      "NamespaceGlobalId": "1e9f7bdf-21db-497f-a433-a53ef2e670fa",
+      "DefinitionPath": "Tokens/PAASysDocuments/PortalRootFolderId.json"
+    },
+    {
+      "GlobalId": "45488827-3312-445e-a199-58fdfed2f22c",
+      "NamespaceGlobalId": "1e9f7bdf-21db-497f-a433-a53ef2e670fa",
+      "DefinitionPath": "Tokens/PAASysDocuments/RenderIcon.json",
+      "SourcePath": "Tokens/PAASysDocuments/RenderIcon.cshtml"
+    },
+    {
+      "GlobalId": "cb838c04-8152-466d-b09d-0ece33839b5d",
+      "NamespaceGlobalId": "1e9f7bdf-21db-497f-a433-a53ef2e670fa",
+      "DefinitionPath": "Tokens/PAASysDocuments/MoveFile.json",
+      "SourcePath": "Tokens/PAASysDocuments/MoveFile.cshtml"
+    },
+    {
+      "GlobalId": "bf73cdf4-f563-4670-a5e9-1251e964a91b",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/ActualModuleVersion.json"
+    },
+    {
+      "GlobalId": "ce932470-71e7-43ab-871f-171d22986930",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/AppBuilderVersion.json"
+    },
+    {
+      "GlobalId": "73694d11-f06e-423f-bd97-43ba49369c43",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/AppInstallChecker.json",
+      "SourcePath": "Tokens/PAASysUpdates/AppInstallChecker.cshtml"
+    },
+    {
+      "GlobalId": "4466d5a8-cb2b-4bc9-8dc8-ed903fab2fa2",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/ChangeLogRed.json",
+      "SourcePath": "Tokens/PAASysUpdates/ChangeLogRed.cshtml"
+    },
+    {
+      "GlobalId": "475d9330-e047-4467-b7c6-1f9a91b8fd7e",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/CheckIfAppIsDev.json"
+    },
+    {
+      "GlobalId": "dd0f3726-30c8-4af3-bfe2-c174d504f55a",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/CurrentDNNVersion.json"
+    },
+    {
+      "GlobalId": "6daf239e-1956-4df8-a1c1-0fa7d29831b7",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/GetHotfixHighestState.json"
+    },
+    {
+      "GlobalId": "e680fa06-15cb-47c0-9667-9e9257b0efc9",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/GetLastCheckedDate.json"
+    },
+    {
+      "GlobalId": "d4bdc1ce-b4da-4b0f-a5de-2d386d64d878",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/GetMajorUpdate.json"
+    },
+    {
+      "GlobalId": "21e498b6-5ce6-4456-8035-51cf531be2e2",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/GetMIDbyModuleName.json"
+    },
+    {
+      "GlobalId": "bba7891c-1bfe-46a7-a919-728af795dbb9",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/GetNextMajorVersion.json"
+    },
+    {
+      "GlobalId": "8d0b3710-2b66-4c1d-b616-177275cb4e81",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/GetUpdatesWFGUID.json"
+    },
+    {
+      "GlobalId": "3a9acbe7-1500-49fd-b7e2-efbfbdb4168a",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/HotfixCount.json"
+    },
+    {
+      "GlobalId": "6c8e4498-fc04-41ec-bc25-89558d646cb7",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/HotfixesBanner.json",
+      "SourcePath": "Tokens/PAASysUpdates/HotfixesBanner.cshtml"
+    },
+    {
+      "GlobalId": "3d664eb9-8e41-4105-86d0-9e4dfc2babee",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/HotfixesBannerToggle.json"
+    },
+    {
+      "GlobalId": "f75a5a10-c3c2-4374-99ac-4c227c32aca1",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/LastVersionReleased.json"
+    },
+    {
+      "GlobalId": "c87aa991-f8dc-4cdd-9cd9-abd335a2abf8",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/NextDNNVersion.json"
+    },
+    {
+      "GlobalId": "54a9a5b9-9cfb-4776-8931-94f96cbc82dc",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/ReleaseVersion.json",
+      "SourcePath": "Tokens/PAASysUpdates/ReleaseVersion.cshtml"
+    },
+    {
+      "GlobalId": "e8b07ee5-f7b1-4317-959c-51ddf7cc651e",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/VersionCompare.json",
+      "SourcePath": "Tokens/PAASysUpdates/VersionCompare.cshtml"
+    },
+    {
+      "GlobalId": "37c1313b-e36b-4b0c-8500-f594a1ccbd20",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/VersionConvert.json",
+      "SourcePath": "Tokens/PAASysUpdates/VersionConvert.cshtml"
+    },
+    {
+      "GlobalId": "f1fc6758-3aef-4210-932a-03c29a3ab5d4",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/CurrentEnvId.json"
+    },
+    {
+      "GlobalId": "2a045e8a-cc7d-4378-8d88-01c5d9988375",
+      "NamespaceGlobalId": "ca59b3fb-2fcf-429b-a64f-4885c217a0fd",
+      "DefinitionPath": "Tokens/PAASysUpdates/FormatVersion.json"
+    },
+    {
+      "GlobalId": "17e3273e-aaab-4c1f-a620-6ef1f09ae69b",
+      "NamespaceGlobalId": "0583676d-fe65-4454-946d-c9b5951b824e",
+      "DefinitionPath": "Tokens/PAASysUserGuide/GetNextEntityName.json"
+    },
+    {
+      "GlobalId": "aaf09d85-cacf-4390-8bcf-85777156b9b2",
+      "NamespaceGlobalId": "0583676d-fe65-4454-946d-c9b5951b824e",
+      "DefinitionPath": "Tokens/PAASysUserGuide/GetConfigurationPath.json",
+      "SourcePath": "Tokens/PAASysUserGuide/GetConfigurationPath.cshtml"
+    },
+    {
+      "GlobalId": "6c0e6c40-c1cc-4c51-b29c-8b7c6ff0a46c",
+      "NamespaceGlobalId": "52d04e8c-8a49-4e53-a2dc-8e37d59b9807",
+      "DefinitionPath": "Tokens/Helper/Test.json"
+    }
+  ],
+  "Namespaces": [],
+  "BuiltInEntities": [
+    {
+      "BuiltInEntityType": "Users",
+      "ContentPath": "Entities/System/Users.json"
+    },
+    {
+      "BuiltInEntityType": "Roles",
+      "ContentPath": "Entities/System/Roles.json"
+    },
+    {
+      "BuiltInEntityType": "Documents",
+      "ContentPath": "Entities/System/Documents.json"
+    },
+    {
+      "BuiltInEntityType": "Images",
+      "ContentPath": "Entities/System/Images.json"
+    }
+  ],
+  "Entities": [
+    {
+      "GlobalId": "d901420c-82ca-4a74-8768-f70789781670",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "Entities/Default/Tip Client.json"
+    },
+    {
+      "GlobalId": "12fe07ee-2383-40e3-9401-52996797a99a",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "Entities/Default/Produs.json"
+    },
+    {
+      "GlobalId": "bb888879-b08b-449d-b687-8edf9f848149",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "Entities/Default/Comanda.json"
+    },
+    {
+      "GlobalId": "b01a0391-fb1a-48bd-99cd-b148688573a2",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "Entities/Default/Client.json"
+    }
+  ],
+  "ApiMethods": [
+    {
+      "GlobalId": "ffd148d4-f133-490f-846d-ce27df17006a",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "APIs/Default/Client.json"
+    },
+    {
+      "GlobalId": "bc0d2cca-5e0b-4952-a104-a26f37675af5",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "APIs/Default/Client.json"
+    },
+    {
+      "GlobalId": "08b90d69-6d22-440e-bf3b-8241506c22da",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "APIs/Default/Clienti.json"
+    },
+    {
+      "GlobalId": "d351bc52-56c9-4824-99c7-028cdc693a37",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "APIs/Default/Client.json"
+    },
+    {
+      "GlobalId": "1b830776-2a68-49a5-ad71-870015a30a08",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "ContentPath": "APIs/Default/Client.json"
+    }
+  ],
+  "Roles": [],
+  "SchedulerJobs": [],
+  "Connectors": [
+    {
+      "GlobalId": "996e8adf-1a04-41a7-89ea-4e6a0afb08a1",
+      "ContentPath": "Connectors/Built-in Database.json"
+    },
+    {
+      "GlobalId": "08ee3233-e156-47cc-bc49-7cab4d8565b6",
+      "ContentPath": "Connectors/External DB.json"
+    },
+    {
+      "GlobalId": "cee69180-6be4-4a26-9fde-06ff930cefec",
+      "ContentPath": "Connectors/Default SMTP.json"
+    }
+  ],
+  "Workflows": [
+    {
+      "GlobalId": "aa60ba3d-03da-4d3a-b4ae-3d8328642a23",
+      "NamespaceGlobalId": "49ae5aa8-2e84-406f-a91e-6ef03bc2300e",
+      "DefinitionPath": "Workflows/System/Check If App Is Dev/workflow.json",
+      "DiagramPath": "Workflows/System/Check If App Is Dev/diagram.xml"
+    },
+    {
+      "GlobalId": "1f497b52-dcd0-4450-bc0b-54a5ffc46eef",
+      "NamespaceGlobalId": "49ae5aa8-2e84-406f-a91e-6ef03bc2300e",
+      "DefinitionPath": "Workflows/System/Format Version/workflow.json",
+      "DiagramPath": "Workflows/System/Format Version/diagram.xml"
+    },
+    {
+      "GlobalId": "a19e4122-fe9f-46c6-8670-419b3f0eec92",
+      "NamespaceGlobalId": "49ae5aa8-2e84-406f-a91e-6ef03bc2300e",
+      "DefinitionPath": "Workflows/System/Last Version Released/workflow.json",
+      "DiagramPath": "Workflows/System/Last Version Released/diagram.xml"
+    },
+    {
+      "GlobalId": "638eecc4-551a-4d81-8f2d-a289a98c3b32",
+      "NamespaceGlobalId": "49ae5aa8-2e84-406f-a91e-6ef03bc2300e",
+      "DefinitionPath": "Workflows/System/Get Major Update/workflow.json",
+      "DiagramPath": "Workflows/System/Get Major Update/diagram.xml"
+    },
+    {
+      "GlobalId": "84650210-1219-4946-b846-a24c7ac7185f",
+      "NamespaceGlobalId": "49ae5aa8-2e84-406f-a91e-6ef03bc2300e",
+      "DefinitionPath": "Workflows/System/Next DNN Version/workflow.json",
+      "DiagramPath": "Workflows/System/Next DNN Version/diagram.xml"
+    },
+    {
+      "GlobalId": "ef26cf67-5294-48b9-b1f3-66b050ee77aa",
+      "NamespaceGlobalId": "49ae5aa8-2e84-406f-a91e-6ef03bc2300e",
+      "DefinitionPath": "Workflows/System/Get App Builder Updates/workflow.json",
+      "DiagramPath": "Workflows/System/Get App Builder Updates/diagram.xml"
+    },
+    {
+      "GlobalId": "644d8afb-dd79-47f1-91ed-35cb68452a2a",
+      "NamespaceGlobalId": "c935f8ec-dfc8-48af-a285-708152b77b8a",
+      "DefinitionPath": "Workflows/Default/Creare Serie Client/workflow.json",
+      "DiagramPath": "Workflows/Default/Creare Serie Client/diagram.xml"
+    }
+  ]
+}
