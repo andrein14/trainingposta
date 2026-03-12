@@ -93,6 +93,32 @@
       "IsFilterable": false,
       "IsSortable": true,
       "OrderIndex": 4
+    },
+    {
+      "Id": 21,
+      "GlobalId": "b6f8b96e-e9ff-4cb7-8544-a5ec1dde562e",
+      "EntityVersionId": 8,
+      "Name": "Status",
+      "Type": {
+        "Id": "Text",
+        "Name": "Text",
+        "InputType": {
+          "Id": "Text",
+          "Name": "Text",
+          "ValueType": 2,
+          "Length": 450,
+          "Icon": "short_text"
+        }
+      },
+      "DefaultValue": null,
+      "NullRecordsValue": null,
+      "EntityVersionRefId": null,
+      "IsDeleted": false,
+      "IsRequired": false,
+      "IsSearchable": true,
+      "IsFilterable": false,
+      "IsSortable": true,
+      "OrderIndex": 5
     }
   ],
   "RolePermissions": {
@@ -276,7 +302,7 @@
   "CreatedDate": "2026-03-10T10:14:24.9066667",
   "CreatedBy": "Andrei Nemes",
   "LastModifiedBy": "Andrei Nemes",
-  "LastModifiedOn": "2026-03-10T11:18:47.3266667",
+  "LastModifiedOn": "2026-03-12T10:00:03.1466667",
   "Icon": "table",
   "Type": 0,
   "BuiltInType": null,
